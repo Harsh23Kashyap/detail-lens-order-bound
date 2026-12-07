@@ -1,0 +1,65 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.13.14), no new build; sealed files copied byte for byte (13 of 13 match results/freeze.json) into results/rerun-clean/ with no __pycache__; bytecode writing off (-B, PYTHONDONTWRITEBYTECODE=1) and bytecode reading redirected to an empty PYTHONPYCACHEPREFIX; environment cleared with env -i",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i HOME=$HOME PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=./results/rerun-clean/no-pycache PYTHONPATH=../../toolkit ./environment/.venv/bin/python -B ./results/rerun-clean/scripts/run_extension.py",
+  "./environment/.venv/bin/python -B validate/compare_rerun.py"
+ ],
+ "rerun_dir": "results/rerun-clean/results/extension",
+ "launch_log": [
+  "queued 2026-12-02T07:56:19+0530",
+  "exit 0",
+  "finished 2026-12-02T07:58:01+0530"
+ ],
+ "compared": [
+  "<set>.jsonl[*].{seed,n,m,pois,full_tree_nodes,full_tree_leaves,paper_tree_size}",
+  "<set>.jsonl[*].methods.{eq6,order}.{nodes,layout,q}",
+  "<set>.jsonl[*].methods.dp.{layout,q}",
+  "primary-n8.jsonl[*].methods.gain.depth1_bound_gain",
+  "analysis.json (every field except median_seconds)",
+  "progress.jsonl[*].{set,seed,ok}",
+  "receipts/*.json.gz {file names, returncode, timed_out, input_sha256}",
+  "extension-run.json.{ran,exit_code,failure_kept,route_failures,outputs,primary_decision}"
+ ],
+ "excluded_fields": [
+  "methods.*.seconds",
+  "analysis.json.*.median_seconds",
+  "progress.jsonl[*].seconds",
+  "receipt seconds, cmd and cwd paths",
+  "extension-run.json started and finished"
+ ],
+ "tolerances": {
+  "nodes": "exact",
+  "layout": "exact",
+  "q": 1e-12,
+  "depth1_bound_gain": 1e-12,
+  "analysis numbers": "exact"
+ },
+ "counts": {
+  "primary-n8.jsonl": {
+   "rows_first": 268,
+   "rows_rerun": 268,
+   "node_counts_compared": 536
+  },
+  "secondary-n5.jsonl": {
+   "rows_first": 268,
+   "rows_rerun": 268,
+   "node_counts_compared": 536
+  },
+  "secondary-n11.jsonl": {
+   "rows_first": 268,
+   "rows_rerun": 268,
+   "node_counts_compared": 536
+  }
+ },
+ "receipts_compared": 804,
+ "rerun_outputs_sha256": {
+  "results/rerun-clean/results/extension/primary-n8.jsonl": "cc5b1ed3dca92ecdb713258ba2e813aeb4f42f9521b78465e20aacca0a539861",
+  "results/rerun-clean/results/extension/secondary-n5.jsonl": "13b6568b09c1f88aa9391ba0fcd557b1cae0bd20a885b44e4ce5282effe3807f",
+  "results/rerun-clean/results/extension/secondary-n11.jsonl": "84cc383e9e9fb7057210f5de7883a96e41735f0de1c9374cb4426e22ba59f42b",
+  "results/rerun-clean/results/extension/analysis.json": "94d9cbedcf5c5bbc3dc62b8a483d2d2fe71c6452827746e3dcb6207104477f61"
+ },
+ "matched": true,
+ "differences": [],
+ "difference_count": 0
+}

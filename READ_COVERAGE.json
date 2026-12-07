@@ -1,0 +1,60 @@
+{
+  "paper": {
+    "title": "Route Visualization using Detail Lenses",
+    "version": "Author preprint (13 pages, PDF created 2009-06-02); published as IEEE TVCG 16(2):235-247, 2010, DOI 10.1109/TVCG.2009.65",
+    "url": "https://www.cg.tuwien.ac.at/research/publications/2009/Karnik-2010-routevis/Karnik-2010-routevis-paper.pdf",
+    "pdf_sha256": "17750546ef4e38ec20fa7454ee4289344cb2221c447516727a014a986522955e"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "4.2 Lens Size",
+    "5.1 Placement Principles",
+    "5.2 Layout Metrics (Equations 1 to 4, coefficient choice)",
+    "6 Producing an Optimal Lens Layout (6.1 Optimal Discrete Layout with Equations 5 and 6, Efficiency Concerns)",
+    "6.2 Refining the Placement by Relaxation",
+    "6.3 Splitting the Lens Order",
+    "6.4 Multiple Page Layouts",
+    "6.5 Embellishments",
+    "7 Implementation",
+    "8 Evaluation and Results (opening and the Fig. 14 table)",
+    "8.4 Discussion of Alternate Layout Methods",
+    "9 Conclusion and Future Work (limitations)"
+  ],
+  "pages_total": 13,
+  "pages_read": 9,
+  "pages_skimmed": 4,
+  "pages_read_list": [1, 4, 5, 6, 7, 8, 9, 11, 12],
+  "pages_skimmed_list": [2, 3, 10, 13],
+  "figures_total": 19,
+  "figures_inspected": [
+    "Fig. 7 (page 5 image)",
+    "Fig. 8 (page 5 image)",
+    "Fig. 9 (page 5 image)",
+    "Fig. 10 (page 6 image)",
+    "Fig. 14 table (page 9 image)",
+    "Fig. 18 (page 12 image)",
+    "Fig. 19 (page 12 image)"
+  ],
+  "figures_caption_only": ["Fig. 6", "Fig. 11", "Fig. 12", "Fig. 13"],
+  "code": {
+    "repo": "none released (no code URL in the paper; Section 7 describes a Java applet and servlet)",
+    "commit": "",
+    "license": "",
+    "files_read": []
+  },
+  "excluded": [
+    {"path": "Section 8.1 to 8.3 user study (Figs. 15, 16, 17)", "reason": "18-participant preference study; not reproducible on a laptop and not the reproduced result; skimmed only"},
+    {"path": "Section 2 Related Work, Section 3 System Overview, Section 4 Detail Lens Design (except 4.2)", "reason": "context only at express depth; skimmed"},
+    {"path": "References (page 13)", "reason": "skimmed"}
+  ],
+  "open_questions": [
+    "Does 'Nodes Processed' in Fig. 14 count all visited search-tree nodes or only leaves?",
+    "Were split orders enabled for every Fig. 14 row? The caption compares 288,897 nodes with the 3.3 million split search space for the 8-lens route.",
+    "For routes with 27 to 29 lenses (more than the 14 that fit on a page), are node counts summed over pages?",
+    "How the mandatory gap of two tiles between the first and last lens is enforced in the slot set (16 border positions for the medium size).",
+    "Which search order (plain, or first lens closest to its POI) produced the Fig. 14 counts.",
+    "The relaxation step size k in pixels and the stopping rule are not given."
+  ]
+}

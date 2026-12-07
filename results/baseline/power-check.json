@@ -1,0 +1,14 @@
+{
+ "paper_ordering": {
+  "routes": 20,
+  "eq6_below_full_tree": 20,
+  "max_ratio": 0.2265625,
+  "median_ratio_n8": 0.042064576048951044
+ },
+ "sd_proxy_log_nodes_n8": 1.043466732983045,
+ "precision_floor_halfwidth_log": 0.125,
+ "n_for_floor": 268,
+ "decision_gap_log": 0.25131442828090617,
+ "n_for_mde_one_sided_0.05_power_0.80": 107,
+ "cohort_size": 268
+}

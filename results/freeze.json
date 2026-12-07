@@ -1,0 +1,19 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T07:43:27+0530",
+ "files": {
+  "PROTOCOL.md": "97a4988d2795df63af71405117118a5ef105e65aef6f642aa56c0d2a89c926fb",
+  "environment/.python-version": "f8faecf2505680716c6279bf2cdec3d5a5ba2ba852f0d7df45d51ac1ce8d9ade",
+  "environment/pyproject.toml": "0557faaebaeef034b7c6dc25e8ba5493511c410894b6841c7be22a58a554eaac",
+  "environment/uv.lock": "6ad8be5ba94041541f38fd1e7ab587a223f297461d806bc0c31534c85f60a575",
+  "scripts/_common.py": "6b7f162728041f5712f15f73c63beec1f40b139f9ca7467725d65500cec17fd1",
+  "scripts/analyze_extension.py": "a773574310b694f43aaacbe5e7adf14b405c380460ba73feef59f09990f595d1",
+  "scripts/power_check.py": "6ab0385063ae94cc8453b413c36bbc4b9eeb82bfbdc448b8fde7623a8eda6c60",
+  "scripts/run_baseline.py": "9ef6400edecb68462f3cf4b3fb16ef8a177a44c8602bd5caaf882e7889b58c0b",
+  "scripts/run_extension.py": "b2d989d82e57e1a05732c8bcd69a9d5704a9ea888f1fbb3d76eb79d7c537321a",
+  "scripts/solve_route.py": "1f8b52706ae12bd50dee2298b3aed51eb82b97f3d0a25a35d316c58025bc67df",
+  "src/lenslayout.py": "54b1aba8306ec7a13f7b007306c504ef65417cdf4bd58839ed0b5834d4a97bdc",
+  "tests/test_lenslayout.py": "3d3ffba5e5e00bcb2d9aeb8aeebcd555990057162003cc32edcce4dec055dfc6",
+  "tests/test_runners.py": "68acdcf1ffa41e1d3b0f61bd319c7abeb81002119ba74106cee4c5a40f831794"
+ }
+}

@@ -1,0 +1,9 @@
+# Citation and structural numbers shown in the static page (not results)
+2
+2010
+10.1109
+4
+# The paper's cost weights (alpha, beta, gamma), quoted as method parameters
+0.75
+0.15
+0.1

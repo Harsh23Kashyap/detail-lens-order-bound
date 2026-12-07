@@ -1,0 +1,16 @@
+{
+ "ran": true,
+ "started": "2026-12-02T07:56:19+0530",
+ "finished": "2026-12-02T07:58:01+0530",
+ "exit_code": 0,
+ "failure_kept": false,
+ "route_failures": 0,
+ "outputs": [
+  "results/extension/primary-n8.jsonl",
+  "results/extension/secondary-n5.jsonl",
+  "results/extension/secondary-n11.jsonl",
+  "results/extension/analysis.json",
+  "results/extension/progress.jsonl"
+ ],
+ "primary_decision": "supported"
+}

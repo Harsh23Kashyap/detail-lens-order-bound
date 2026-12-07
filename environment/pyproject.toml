@@ -1,0 +1,6 @@
+[project]
+name = "detail-lens-layout-repro"
+version = "0.1.0"
+description = "Node-count reproduction of the bounded lens-layout search (Karnick et al. 2010) on synthetic routes"
+requires-python = ">=3.12"
+dependencies = ["pytest==8.4.2"]

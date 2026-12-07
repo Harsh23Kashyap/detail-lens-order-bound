@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "light text",
+   "fg": "#1f2421",
+   "bg": "#fbfaf6",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#555a53",
+   "bg": "#fbfaf6",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on plate",
+   "fg": "#555a53",
+   "bg": "#f2efe5",
+   "kind": "text"
+  },
+  {
+   "name": "light text on plate",
+   "fg": "#1f2421",
+   "bg": "#f2efe5",
+   "kind": "text"
+  },
+  {
+   "name": "light link and accent text",
+   "fg": "#b45309",
+   "bg": "#fbfaf6",
+   "kind": "text"
+  },
+  {
+   "name": "light button text on ink",
+   "fg": "#fbfaf6",
+   "bg": "#1f2421",
+   "kind": "text"
+  },
+  {
+   "name": "light route line on plate",
+   "fg": "#b45309",
+   "bg": "#f2efe5",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border",
+   "fg": "#6f746b",
+   "bg": "#fbfaf6",
+   "kind": "ui"
+  },
+  {
+   "name": "light Equation 6 bar",
+   "fg": "#6f746b",
+   "bg": "#fbfaf6",
+   "kind": "ui"
+  },
+  {
+   "name": "light order-aware bar",
+   "fg": "#b45309",
+   "bg": "#fbfaf6",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text",
+   "fg": "#ebe7dc",
+   "bg": "#171a18",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#b4b4a8",
+   "bg": "#171a18",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on plate",
+   "fg": "#b4b4a8",
+   "bg": "#202420",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on plate",
+   "fg": "#ebe7dc",
+   "bg": "#202420",
+   "kind": "text"
+  },
+  {
+   "name": "dark link and accent text",
+   "fg": "#eb9a4f",
+   "bg": "#171a18",
+   "kind": "text"
+  },
+  {
+   "name": "dark button text on ink",
+   "fg": "#171a18",
+   "bg": "#ebe7dc",
+   "kind": "text"
+  },
+  {
+   "name": "dark route line on plate",
+   "fg": "#eb9a4f",
+   "bg": "#202420",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#8f938a",
+   "bg": "#171a18",
+   "kind": "ui"
+  },
+  {
+   "name": "dark Equation 6 bar",
+   "fg": "#8f938a",
+   "bg": "#171a18",
+   "kind": "ui"
+  },
+  {
+   "name": "dark order-aware bar",
+   "fg": "#eb9a4f",
+   "bg": "#171a18",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["detail-lenses-prefs"],
+  "steps": [
+    {"name": "pick the largest cut", "actions": [{"click": "[data-pick=largest]"}], "expect": [{"text": ["#case-title", "Route seed \\d+"]}, {"visible": "[data-pick=largest][aria-pressed=true]"}, {"text": ["#case-rank", "^1 of 268"]}]},
+    {"name": "choose a route from the list", "actions": [{"select": ["#route-select", "1000"]}], "expect": [{"text": ["#case-title", "Route seed 1000"]}, {"text": ["#eq6-nodes", "21,041 nodes"]}, {"text": ["#order-nodes", "6,781 nodes"]}]},
+    {"name": "play the lens order", "actions": [{"click": "#play"}, {"wait": 5600}], "expect": [{"text": ["#playstate", "All 8 lenses placed"]}, {"count": [".plate .lens", 8]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"count": [".plate .lens", 8]}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

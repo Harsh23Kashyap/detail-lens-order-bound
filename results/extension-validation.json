@@ -1,0 +1,518 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/primary-n8.jsonl": "872a5d4b2c0dca1ac8a66cf66304024933094386315b149826659bdfd9b727a7",
+  "results/extension/secondary-n5.jsonl": "b0033948b17c9bc970fe1d9cef6714cfd79a06a659689cb2f3db27ec027ab9c7",
+  "results/extension/secondary-n11.jsonl": "2d141c098328b5101db6a401f1d7bda21b32adb5ec8d5d5d3d3f338036d08cad",
+  "results/extension/analysis.json": "097a70166a6a14a821e2ffc9833109963c202b5fcd566398dced8d9f604a0447",
+  "results/extension/progress.jsonl": "c104e1313a941c40a0d2732c3361c5a8ca349eb1018e60a0311782ad624fa537",
+  "results/extension-run.json": "29bbf81f388eada857dd2167178437c7cd44c521625706fb796422ea377d36ff",
+  "results/extension-run.runner.json": "87542999e3558b813b6a8e1867b65af505a1673a9102b6f937a2fff537bafebe",
+  "results/freeze.json": "86a496e743355910fcb60d5744b19d1213461b718e3fe7517400e3e2adbe5abe",
+  "results/extension/receipts/*.json.gz": "0da39808e374389f5ddf60f101464563c3534bc100f456bf562d669d9b3a2233"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal: every sealed file matches results/freeze.json",
+   "ok": true,
+   "detail": "13 of 13 match"
+  },
+  {
+   "name": "run record: ran, exit 0, no route failures",
+   "ok": true,
+   "detail": "exit_code 0, route_failures 0"
+  },
+  {
+   "name": "run record: runner fields unchanged and runner file hash matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary-n8: 268 rows, seeds 1000 to 1267 in order",
+   "ok": true,
+   "detail": "268 rows"
+  },
+  {
+   "name": "primary-n8: n = 8, m = 16 and n POIs on every row",
+   "ok": true,
+   "detail": "bad rows: []"
+  },
+  {
+   "name": "primary-n8: every POI inside the 3 x 3 tile map area",
+   "ok": true,
+   "detail": "outside: []"
+  },
+  {
+   "name": "primary-n8: no route error and all three methods present",
+   "ok": true,
+   "detail": "0 errors"
+  },
+  {
+   "name": "primary-n8: full tree counts match 2m sum C(m-n+j, j), 2m C(m-1, n-1), 2m C(m, n)",
+   "ok": true,
+   "detail": "full tree nodes 366080; bad: []"
+  },
+  {
+   "name": "primary-n8: every layout uses n distinct slots in one direction within one lap",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "primary-n8: reported q equals Equations 1 to 4 on the reported layout (1e-9)",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "primary-n8: all three methods reach the independent DP optimum (1e-9)",
+   "ok": true,
+   "detail": "804 of 804 method results optimal; bad: []"
+  },
+  {
+   "name": "primary-n8: node counts are integers between n and the full tree size",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary-n8: each row equals its receipt stdout (exit 0, not timed out)",
+   "ok": true,
+   "detail": "missing [], mismatched []"
+  },
+  {
+   "name": "primary-n8: receipt input hashes equal the seal",
+   "ok": true,
+   "detail": "268 of 268"
+  },
+  {
+   "name": "primary-n8: routes, errors, mismatch and R above 1 lists match",
+   "ok": true,
+   "detail": "routes 268, mismatches 0, R above 1 0"
+  },
+  {
+   "name": "primary-n8: geometric-mean R recomputed (relative 1e-12)",
+   "ok": true,
+   "detail": "recomputed 0.24431053947162704, reported 0.24431053947162704"
+  },
+  {
+   "name": "primary-n8: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed",
+   "ok": true,
+   "detail": "middle R values (0.23506059339740912, 0.23852459016393443), reported median 0.236786257421769, SD 0.41993241836357764, below 1 268"
+  },
+  {
+   "name": "primary-n8: median nodes recomputed",
+   "ok": true,
+   "detail": "{'eq6': 16878.0, 'order': 4081.5}"
+  },
+  {
+   "name": "primary-n8: median seconds equal the median of the row timings",
+   "ok": true,
+   "detail": "{'eq6': 0.0027, 'order': 0.0019, 'dp': 0.0007}"
+  },
+  {
+   "name": "primary-n8: reported half-width equals half the log width of the reported interval",
+   "ok": true,
+   "detail": "0.05004106950152387"
+  },
+  {
+   "name": "primary-n8: reported interval contains the reported point",
+   "ok": true,
+   "detail": "[0.2325685496784426, 0.25704911045420553]"
+  },
+  {
+   "name": "primary-n8: independent bootstrap interval within 0.005 of the reported one",
+   "ok": true,
+   "detail": "independent [0.2328, 0.2572], reported [0.2326, 0.2570]"
+  },
+  {
+   "name": "primary: decision re-derived from the PROTOCOL.md rules",
+   "ok": true,
+   "detail": "re-derived supported, reported supported"
+  },
+  {
+   "name": "primary: depth-1 bound gain recomputed from the POIs (1e-9)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: Spearman rho between G and log R recomputed (1e-9)",
+   "ok": true,
+   "detail": "recomputed 0.12824624216123343, reported 0.12824624216123343"
+  },
+  {
+   "name": "primary: mechanism verdict follows the protocol rule (rho below 0 and interval below 0)",
+   "ok": true,
+   "detail": "verdict not shown, interval [0.0032251588576216743, 0.25203356449081865]"
+  },
+  {
+   "name": "primary: independent bootstrap interval for rho within 0.02 of the reported one",
+   "ok": true,
+   "detail": "independent [0.0019, 0.2502], reported [0.0032, 0.2520]"
+  },
+  {
+   "name": "secondary-n5: 268 rows, seeds 1000 to 1267 in order",
+   "ok": true,
+   "detail": "268 rows"
+  },
+  {
+   "name": "secondary-n5: n = 5, m = 16 and n POIs on every row",
+   "ok": true,
+   "detail": "bad rows: []"
+  },
+  {
+   "name": "secondary-n5: every POI inside the 3 x 3 tile map area",
+   "ok": true,
+   "detail": "outside: []"
+  },
+  {
+   "name": "secondary-n5: no route error and all three methods present",
+   "ok": true,
+   "detail": "0 errors"
+  },
+  {
+   "name": "secondary-n5: full tree counts match 2m sum C(m-n+j, j), 2m C(m-1, n-1), 2m C(m, n)",
+   "ok": true,
+   "detail": "full tree nodes 58240; bad: []"
+  },
+  {
+   "name": "secondary-n5: every layout uses n distinct slots in one direction within one lap",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "secondary-n5: reported q equals Equations 1 to 4 on the reported layout (1e-9)",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "secondary-n5: all three methods reach the independent DP optimum (1e-9)",
+   "ok": true,
+   "detail": "804 of 804 method results optimal; bad: []"
+  },
+  {
+   "name": "secondary-n5: node counts are integers between n and the full tree size",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary-n5: each row equals its receipt stdout (exit 0, not timed out)",
+   "ok": true,
+   "detail": "missing [], mismatched []"
+  },
+  {
+   "name": "secondary-n5: receipt input hashes equal the seal",
+   "ok": true,
+   "detail": "268 of 268"
+  },
+  {
+   "name": "secondary-n5: routes, errors, mismatch and R above 1 lists match",
+   "ok": true,
+   "detail": "routes 268, mismatches 0, R above 1 0"
+  },
+  {
+   "name": "secondary-n5: geometric-mean R recomputed (relative 1e-12)",
+   "ok": true,
+   "detail": "recomputed 0.5520953720562318, reported 0.5520953720562318"
+  },
+  {
+   "name": "secondary-n5: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed",
+   "ok": true,
+   "detail": "middle R values (0.5485, 0.5498442367601246), reported median 0.5491717070852506, SD 0.2905727959861881, below 1 268"
+  },
+  {
+   "name": "secondary-n5: median nodes recomputed",
+   "ok": true,
+   "detail": "{'eq6': 2746.5, 'order': 1457.5}"
+  },
+  {
+   "name": "secondary-n5: median seconds equal the median of the row timings",
+   "ok": true,
+   "detail": "{'eq6': 0.0004, 'order': 0.0006, 'dp': 0.0006}"
+  },
+  {
+   "name": "secondary-n5: reported half-width equals half the log width of the reported interval",
+   "ok": true,
+   "detail": "0.03444281059536619"
+  },
+  {
+   "name": "secondary-n5: reported interval contains the reported point",
+   "ok": true,
+   "detail": "[0.5334470875800164, 0.5714891553104654]"
+  },
+  {
+   "name": "secondary-n5: independent bootstrap interval within 0.005 of the reported one",
+   "ok": true,
+   "detail": "independent [0.5332, 0.5712], reported [0.5334, 0.5715]"
+  },
+  {
+   "name": "secondary-n11: 268 rows, seeds 1000 to 1267 in order",
+   "ok": true,
+   "detail": "268 rows"
+  },
+  {
+   "name": "secondary-n11: n = 11, m = 16 and n POIs on every row",
+   "ok": true,
+   "detail": "bad rows: []"
+  },
+  {
+   "name": "secondary-n11: every POI inside the 3 x 3 tile map area",
+   "ok": true,
+   "detail": "outside: []"
+  },
+  {
+   "name": "secondary-n11: no route error and all three methods present",
+   "ok": true,
+   "detail": "0 errors"
+  },
+  {
+   "name": "secondary-n11: full tree counts match 2m sum C(m-n+j, j), 2m C(m-1, n-1), 2m C(m, n)",
+   "ok": true,
+   "detail": "full tree nodes 256256; bad: []"
+  },
+  {
+   "name": "secondary-n11: every layout uses n distinct slots in one direction within one lap",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "secondary-n11: reported q equals Equations 1 to 4 on the reported layout (1e-9)",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "secondary-n11: all three methods reach the independent DP optimum (1e-9)",
+   "ok": true,
+   "detail": "804 of 804 method results optimal; bad: []"
+  },
+  {
+   "name": "secondary-n11: node counts are integers between n and the full tree size",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary-n11: each row equals its receipt stdout (exit 0, not timed out)",
+   "ok": true,
+   "detail": "missing [], mismatched []"
+  },
+  {
+   "name": "secondary-n11: receipt input hashes equal the seal",
+   "ok": true,
+   "detail": "268 of 268"
+  },
+  {
+   "name": "secondary-n11: routes, errors, mismatch and R above 1 lists match",
+   "ok": true,
+   "detail": "routes 268, mismatches 0, R above 1 0"
+  },
+  {
+   "name": "secondary-n11: geometric-mean R recomputed (relative 1e-12)",
+   "ok": true,
+   "detail": "recomputed 0.1212098154559464, reported 0.1212098154559464"
+  },
+  {
+   "name": "secondary-n11: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed",
+   "ok": true,
+   "detail": "middle R values (0.11646690984887963, 0.1165532879818594), reported median 0.11651009091050324, SD 0.3635796508980287, below 1 268"
+  },
+  {
+   "name": "secondary-n11: median nodes recomputed",
+   "ok": true,
+   "detail": "{'eq6': 34797.5, 'order': 3887.5}"
+  },
+  {
+   "name": "secondary-n11: median seconds equal the median of the row timings",
+   "ok": true,
+   "detail": "{'eq6': 0.0066, 'order': 0.0021, 'dp': 0.0006}"
+  },
+  {
+   "name": "secondary-n11: reported half-width equals half the log width of the reported interval",
+   "ok": true,
+   "detail": "0.043485929535023615"
+  },
+  {
+   "name": "secondary-n11: reported interval contains the reported point",
+   "ok": true,
+   "detail": "[0.11609686767721256, 0.12664612348492688]"
+  },
+  {
+   "name": "secondary-n11: independent bootstrap interval within 0.005 of the reported one",
+   "ok": true,
+   "detail": "independent [0.1162, 0.1266], reported [0.1161, 0.1266]"
+  },
+  {
+   "name": "progress: 804 entries, one per set and seed in run order, all ok",
+   "ok": true,
+   "detail": "804 entries"
+  },
+  {
+   "name": "receipts: exactly 804 receipt files",
+   "ok": true,
+   "detail": "804 files"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two primary rows",
+   "rejected": true,
+   "failed_checks": [
+    "primary-n8: 268 rows, seeds 1000 to 1267 in order"
+   ]
+  },
+  {
+   "name": "score change: order-aware nodes plus 1 on one primary route",
+   "rejected": true,
+   "failed_checks": [
+    "primary-n8: each row equals its receipt stdout (exit 0, not timed out)",
+    "primary-n8: geometric-mean R recomputed (relative 1e-12)",
+    "primary-n8: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed"
+   ]
+  },
+  {
+   "name": "score change: Equation 6 q plus 0.01 on one primary route",
+   "rejected": true,
+   "failed_checks": [
+    "primary-n8: reported q equals Equations 1 to 4 on the reported layout (1e-9)",
+    "primary-n8: all three methods reach the independent DP optimum (1e-9)",
+    "primary-n8: each row equals its receipt stdout (exit 0, not timed out)",
+    "primary-n8: routes, errors, mismatch and R above 1 lists match",
+    "primary: decision re-derived from the PROTOCOL.md rules"
+   ]
+  },
+  {
+   "name": "membership change: last primary seed replaced by 1268",
+   "rejected": true,
+   "failed_checks": [
+    "primary-n8: 268 rows, seeds 1000 to 1267 in order",
+    "primary-n8: each row equals its receipt stdout (exit 0, not timed out)"
+   ]
+  },
+  {
+   "name": "membership change: one 11-lens route dropped",
+   "rejected": true,
+   "failed_checks": [
+    "secondary-n11: 268 rows, seeds 1000 to 1267 in order",
+    "secondary-n11: routes, errors, mismatch and R above 1 lists match",
+    "secondary-n11: geometric-mean R recomputed (relative 1e-12)",
+    "secondary-n11: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed",
+    "secondary-n11: median nodes recomputed"
+   ]
+  },
+  {
+   "name": "label flip: eq6 and order results swapped on one primary route",
+   "rejected": true,
+   "failed_checks": [
+    "primary-n8: each row equals its receipt stdout (exit 0, not timed out)",
+    "primary-n8: routes, errors, mismatch and R above 1 lists match",
+    "primary-n8: geometric-mean R recomputed (relative 1e-12)",
+    "primary-n8: reported median R lies between the two middle R values; SD of log R and routes with R below 1 recomputed",
+    "primary-n8: median nodes recomputed",
+    "primary: decision re-derived from the PROTOCOL.md rules",
+    "primary: Spearman rho between G and log R recomputed (1e-9)"
+   ]
+  },
+  {
+   "name": "label flip: primary decision changed to tie",
+   "rejected": true,
+   "failed_checks": [
+    "primary: decision re-derived from the PROTOCOL.md rules"
+   ]
+  },
+  {
+   "name": "label flip: mechanism verdict changed to shown",
+   "rejected": true,
+   "failed_checks": [
+    "primary: mechanism verdict follows the protocol rule (rho below 0 and interval below 0)"
+   ]
+  },
+  {
+   "name": "hash: a sealed source file differs from the seal",
+   "rejected": true,
+   "failed_checks": [
+    "seal: every sealed file matches results/freeze.json"
+   ]
+  },
+  {
+   "name": "input change: one POI moved on a 5-lens route",
+   "rejected": true,
+   "failed_checks": [
+    "secondary-n5: reported q equals Equations 1 to 4 on the reported layout (1e-9)",
+    "secondary-n5: all three methods reach the independent DP optimum (1e-9)",
+    "secondary-n5: each row equals its receipt stdout (exit 0, not timed out)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_n8": {
+   "routes": 268,
+   "geometric_mean_R": 0.24431053947162704,
+   "median_R": 0.23679259178067177,
+   "routes_R_below_1": 268,
+   "order_above_eq6": [],
+   "optimum_mismatch": [],
+   "sd_log_R": 0.41993241836357764,
+   "median_nodes": {
+    "eq6": 16878.0,
+    "order": 4081.5
+   },
+   "median_eq6_nodes_over_full_tree": 0.046104676573426574,
+   "ci95_R_independent_bootstrap": [
+    0.23275129643682865,
+    0.2572164263976894
+   ]
+  },
+  "primary_endpoint": {
+   "geometric_mean_R": 0.24431053947162704,
+   "decision": "supported",
+   "routes": 268
+  },
+  "mechanism": {
+   "spearman_G_vs_logR": 0.12824624216123343,
+   "ci95_independent_bootstrap": [
+    0.0018881375893373999,
+    0.25016700785209667
+   ]
+  },
+  "secondary_n5": {
+   "routes": 268,
+   "geometric_mean_R": 0.5520953720562318,
+   "median_R": 0.5491721183800623,
+   "routes_R_below_1": 268,
+   "order_above_eq6": [],
+   "optimum_mismatch": [],
+   "sd_log_R": 0.2905727959861881,
+   "median_nodes": {
+    "eq6": 2746.5,
+    "order": 1457.5
+   },
+   "median_eq6_nodes_over_full_tree": 0.04715831043956044,
+   "ci95_R_independent_bootstrap": [
+    0.5332061296997486,
+    0.5711948993254516
+   ]
+  },
+  "secondary_n11": {
+   "routes": 268,
+   "geometric_mean_R": 0.1212098154559464,
+   "median_R": 0.11651009891536951,
+   "routes_R_below_1": 268,
+   "order_above_eq6": [],
+   "optimum_mismatch": [],
+   "sd_log_R": 0.3635796508980287,
+   "median_nodes": {
+    "eq6": 34797.5,
+    "order": 3887.5
+   },
+   "median_eq6_nodes_over_full_tree": 0.13579194243256743,
+   "ci95_R_independent_bootstrap": [
+    0.11616978280360267,
+    0.12656237092816514
+   ]
+  }
+ },
+ "notes": [
+  "Slot coordinates: tile centres of the 16 ring tiles, y up, clockwise from the top-left tile, as PROTOCOL.md describes; Equations 1 to 4 recomputed on every reported layout.",
+  "Bootstrap intervals use an independent resampling routine with the registered seeds, so they are compared within a tolerance, not exactly.",
+  "For an even route count any value between the two middle R values is a median, so the median R check accepts that closed interval.",
+  "Corruption tests rerun every check except the two bootstrap comparisons."
+ ]
+}
