@@ -1,5 +1,7 @@
 # An order-aware bound for the detail-lens layout search
 
+[Study website](https://harsh23kashyap.github.io/detail-lens-order-bound/)
+
 This project reimplements the exact discrete layout search from Karnick, Cline, Jeschke, Razdan and Wonka, "Route Visualization using Detail Lenses", IEEE Transactions on Visualization and Computer Graphics 16(2), 2010 (https://doi.org/10.1109/TVCG.2009.65), tests one change to its bound, and ships a static site that shows every evaluated route.
 
 ## Question
