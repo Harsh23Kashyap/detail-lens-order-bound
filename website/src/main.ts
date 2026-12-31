@@ -104,7 +104,7 @@ function render(data: Data): void {
       <button type="button" data-pick="smallest" aria-pressed="false">Smallest cut</button>
     </div>
     <label class="field" for="route-select">Route<select id="route-select"></select></label>
-    <div class="bars" aria-label="Nodes processed on this route">
+    <div class="bars" role="region" aria-label="Nodes processed on this route">
       <div class="bar-row"><span class="bar-label">Equation 6 search</span><span class="bar-value mono" id="eq6-nodes"></span><span class="bar eq6" id="eq6-bar"></span></div>
       <div class="bar-row"><span class="bar-label">Order-aware search</span><span class="bar-value mono" id="order-nodes"></span><span class="bar order" id="order-bar"></span></div>
     </div>
@@ -171,10 +171,13 @@ function render(data: Data): void {
   drawChart(data.series);
 }
 
-async function start(): Promise<void> {
+const retry = document.querySelector<HTMLButtonElement>("#retry")!;
+
+async function start(retrying = false): Promise<void> {
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   status.setAttribute("aria-busy", "true");
   status.textContent = "Loading saved results";
-  errorBox.hidden = true;
+  if (!retrying) errorBox.hidden = true;
   try {
     const data = (await loadData()) as Data;
     if (!Array.isArray(data.routes) || !data.routes.length || !Array.isArray(data.series)) throw new Error("unexpected data shape");
@@ -182,12 +185,24 @@ async function start(): Promise<void> {
     app.setAttribute("data-ready", "");
     status.setAttribute("aria-busy", "false");
     status.textContent = `Saved results loaded: ${data.routes.length} routes`;
+    // A keyboard retry should resume at the study, unless the reader moved focus.
+    const focusResults = document.activeElement === retry;
+    errorBox.hidden = true;
+    if (focusResults) {
+      const heading = [...document.querySelectorAll<HTMLElement>("h1")].find((item) => item.getClientRects().length > 0)!;
+      heading.tabIndex = -1;
+      heading.focus();
+    }
   } catch {
     status.setAttribute("aria-busy", "false");
     status.textContent = "";
     errorBox.hidden = false;
+  } finally {
+    retry.removeAttribute("aria-disabled");
   }
 }
 
-document.querySelector("#retry")!.addEventListener("click", () => void start());
+retry.addEventListener("click", () => {
+  if (retry.getAttribute("aria-disabled") !== "true") void start(true);
+});
 void start();

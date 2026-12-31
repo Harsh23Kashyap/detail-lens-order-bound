@@ -112,3 +112,5 @@ select { width: 100%; color: var(--ink); background: var(--paper); border: 1px s
 
 footer { border-top: 1px solid var(--hair); padding-top: 16px; padding-bottom: 32px; color: var(--muted); font-size: 0.875rem; }
 footer p { margin: 0 0 4px; }
+
+#route-select { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
